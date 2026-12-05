@@ -2,10 +2,10 @@
 
 Read this file first when continuing the ARS content migration in a new chat.
 
-## SEO T02 steel price page preview, 2026-12-05
+## SEO T02 steel price page release, 2026-12-05
 
 - Only the three numbered paragraphs under “What should builders know about TMT steel price today?” changed on `/tmt-steel-price-today`. See the [migration record and preview checks](docs/content-migration/steel-price-today-restoration.md).
-- Approval covers Vercel staging only. Keep the Hostinger release separate and record its publication date if approved after SEO reviews the 24–30 October Search Console data.
+- ARS approved production publication on 5 December after the [Vercel preview](https://ars-green-steel-ihqfrkpyh-baburaos-projects-1c568830.vercel.app/tmt-steel-price-today) passed. Track T02 separately from the earlier pricing summary and blog link corrections.
 
 ## WhatsApp chatbot destination, 2026-12-05
 
