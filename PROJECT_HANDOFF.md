@@ -2,9 +2,9 @@
 
 Read this file first when continuing the ARS content migration in a new chat.
 
-## Steel price performance preview, 2026-12-07
+## Steel price performance release, 2026-12-07
 
-- Review `codex/price-performance` on Vercel before any production release. The price page prioritizes the matching hero image and uses static sections. Breadcrumb destinations and links on this page load when followed. See the [measurements and regression checks](docs/content-migration/steel-price-today-restoration.md#local-verification-completed).
+- ARS approved production publication on 7 December after reviewing [Vercel Preview f7fe94e](https://ars-green-steel-eei14adb2-baburaos-projects-1c568830.vercel.app/tmt-steel-price-today). The price page prioritizes the matching hero image and uses static sections. Breadcrumb destinations and links on this page load when followed. See the [measurements and regression checks](docs/content-migration/steel-price-today-restoration.md#local-verification-completed).
 - All six forms passed local tests with an isolated database and simulated Salesforce, Sheets and Meta deliveries. Browser checks covered GA4, Tag Manager and Meta event queues. Live provider receipt and a public PageSpeed score require separate verification.
 
 ## Steel price accessibility release, 2026-12-07
