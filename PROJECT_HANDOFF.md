@@ -2,6 +2,10 @@
 
 Read this file first when continuing the ARS content migration in a new chat.
 
+## Steel price accessibility review, 2026-12-07
+
+- Staging only on `codex/price-accessibility`. The [price page checks](docs/content-migration/steel-price-today-restoration.md#local-verification-completed) cover the darker “01” marker, product grade link names and shared logo link. Production publication needs separate approval.
+
 ## SEO T02 steel price page release, 2026-12-05
 
 - Only the three numbered paragraphs under “What should builders know about TMT steel price today?” changed on `/tmt-steel-price-today`. See the [migration record and preview checks](docs/content-migration/steel-price-today-restoration.md).
