@@ -2,9 +2,9 @@
 
 Read this file first when continuing the ARS content migration in a new chat.
 
-## Dealer Network staging review, 12 December 2026
+## Dealer Network release approved, 12 December 2026
 
-The [temporary dealer assistance change](docs/content-migration/implemented-pages-audit.md#dealer-network) keeps `/our-network` available for sales and quotes. Set `dealerLocatorEnabled` in `src/lib/dealer-network.ts` to `true` and rebuild to restore search. Production publication awaits review.
+The [temporary dealer assistance change](docs/content-migration/implemented-pages-audit.md#dealer-network) keeps `/our-network` available for sales and quotes. Set `dealerLocatorEnabled` in `src/lib/dealer-network.ts` to `true` and rebuild to restore search. Keep the internal verification note off the page in both views.
 
 ## Tracking release, 2026-12-07
 

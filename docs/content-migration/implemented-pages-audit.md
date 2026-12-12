@@ -30,10 +30,11 @@ Codex reviewed [the ARS network page](https://arsgroup.in/our-network) on 12 Dec
 
 The assistance page replaces search, filters and results with local dealer and availability guidance. Navigation and buying links use Dealer Network. City text and FAQs direct visitors to sales. The directory data and the dealer sign-up route are unchanged.
 
+- During staging review, ARS requested removal of the “Client verification note” below the sales links. It pointed visitors to office details and a form outside the sales section. Both dealer views now omit that box. The contact page keeps its own guidance.
 - The original description in `src/data/seo-metadata.json` offers a list by city and PIN code. During the pause the page and social descriptions read “Contact ARS sales for help finding an authorised TMT steel dealer in South India. Share your city or PIN code to check local availability and request a quote.”
 - Set `dealerLocatorEnabled` in `src/lib/dealer-network.ts` to `true` and rebuild to restore the directory, locator navigation and original metadata. The general sales guidance also works alongside the directory.
 - Local checks covered both switch settings, the mobile menu, desktop and tablet layouts, keyboard navigation, quote and phone destinations, the sitemap and all 32 city FAQ pairs. With search off the rendered pages, route payloads and browser JavaScript contained no dealer records. Six enquiry handlers passed isolated checks with simulated providers. No live submissions were made.
-- Vercel is for review with indexing disabled. Check the public page and indexing directives after separate approval for production.
+- ARS approved publication on 12 December 2026. Verify that the public page allows indexing, retains the sales and quote links and omits the directory and verification note. Vercel previews should continue to block indexing.
 
 ## Cross-page blockers
 

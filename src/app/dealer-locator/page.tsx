@@ -4,7 +4,7 @@ import { ArrowRight, MapPin, Phone } from "lucide-react";
 import { ResponsiveHeroImage } from "@/components/responsive-hero-image";
 import { SectionKicker } from "@/components/section-kicker";
 import { SiteHeader } from "@/components/site-header";
-import { clientVerificationSummary, verifiedContactDetails } from "@/data/business-verification";
+import { verifiedContactDetails } from "@/data/business-verification";
 import { dealerLocatorEnabled, dealerNetworkTitle } from "@/lib/dealer-network";
 import DealerSearch from "./dealer-search";
 
@@ -142,14 +142,6 @@ export default function DealerLocatorPage() {
       </section>
 
       {dealerLocatorEnabled ? <DealerDirectory /> : <DealerAssistance />}
-
-      <section className="bg-white py-8">
-        <div className="ars-container rounded-[18px] border border-brand-blue/10 bg-surface-50 p-5 text-sm leading-7 text-steel-700">
-          <strong className="text-ink-900">Client verification note:</strong>{" "}
-          {clientVerificationSummary.contact}
-        </div>
-      </section>
-
     </main>
   );
 }
