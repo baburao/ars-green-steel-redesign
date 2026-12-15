@@ -356,6 +356,7 @@ export function BlogArticleTemplate({
           desktopSrc={articleImage}
           mobileSrc={editorialPost?.mobileImage || getBlogHeroMobileSrc(article.slug)}
           alt={articleImageAlt}
+          style={editorialPost?.heroPosition ? { objectPosition: editorialPost.heroPosition } : undefined}
           className="object-cover opacity-85"
         />
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(6,13,30,0.66)_0%,rgba(6,13,30,0.48)_48%,rgba(6,13,30,0.18)_100%)]" />

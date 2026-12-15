@@ -24,4 +24,4 @@ The five dedicated routes, blog index and sitemap check the date on each request
 - Checked Chromium at 320, 390, 768, 1024 and 1440 CSS pixels, including keyboard interaction with the mobile article navigation. All eight tables fit their containers. No form was submitted.
 - Local build, type checks, internal route checks and migration audit passed. Lint reported 14 existing warnings and no errors.
 
-The supplied TMT, M20 and M25 banners use separate desktop and mobile WebP files. The M30 and general mixing guides use the existing ARS concrete imagery pending their banners. The illustrations do not identify any particular ARS location. Production publication and verification remain pending.
+All five guides now use the supplied desktop and mobile banners, converted to WebP at their original dimensions. The M30 and general mixing guides use individual crop positions so the testing machine and mixer chute stay visible on narrower screens. The illustrations do not identify any particular ARS location. Production publication and verification remain pending.

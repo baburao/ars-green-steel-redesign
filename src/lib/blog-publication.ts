@@ -12,7 +12,18 @@ import { getBlogMigrationEntry } from "@/lib/blog-migration";
 // Align this with the actual launch day in India before the production merge.
 // Two opening posts catch up the missed slot without backdating either article.
 const launchDay = "2026-12-15";
-type Guide = typeof mixing & { closing?: string[]; quickTakeaway?: string };
+
+type Guide = Pick<EditorialBlogPost,
+  "slug" | "title" | "metaTitle" | "metaDescription" | "readTime" | "quickTakeaway" |
+  "image" | "mobileImage" | "imageAlt" | "heroPosition"
+> & {
+  category: string;
+  heroSummary: string;
+  content: string[];
+  closing?: string[];
+  faq: { heading: string; items: NonNullable<EditorialBlogPost["faqs"]> };
+};
+
 const schedule: { source: Guide; day: number; original?: string }[] = [
   { source: tmt, day: 0, original: "2024-10-01" },
   { source: m20, day: 0 },

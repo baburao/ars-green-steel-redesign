@@ -27,6 +27,7 @@ export type EditorialBlogPost = {
   modifiedAt?: string;
   image: string;
   mobileImage: string;
+  heroPosition?: string;
   imageAlt: string;
   bodyHtml: string;
 };
